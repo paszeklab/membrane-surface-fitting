@@ -1,0 +1,20 @@
+name: membrane-surface-fitting
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  # Core
+  - python>=3.10
+  - numpy>=1.24
+  - scipy>=1.10
+  - matplotlib>=3.7
+  - pandas>=2.0
+  - openpyxl>=3.1
+  - jupyter
+  - notebook
+
+  # Optional — interactive 3-D rendering (Sections 6 & 7)
+  # Uncomment to include:
+  # - pyvista>=0.43
+  # - pyvistaqt>=0.11
+  # - pyqt>=5.15
